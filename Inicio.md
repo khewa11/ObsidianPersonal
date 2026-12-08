@@ -17,7 +17,8 @@ tags:
 
 ## 💼 Desarrollo profesional
 - [[Plan de Desarrollo Profesional]]: meta, dirección, etapas y brechas
-- [[Mercado Laboral y Prácticas 2027]]: qué pide el mercado, ofertas y postulaciones
+- [[Carrera y Mercado Laboral TI 2026-2028]]: informe de sueldos, sectores, especializaciones y plan a 24 meses
+- [[Mercado Laboral y Prácticas 2027]]: ofertas de práctica analizadas y postulaciones
 - [[Portafolio]]: proyectos P1 a P9
 - [[Certificaciones]] · [[Cursos y Autoaprendizaje]]
 

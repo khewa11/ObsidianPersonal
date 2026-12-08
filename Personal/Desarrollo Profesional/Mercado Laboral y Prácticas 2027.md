@@ -12,7 +12,7 @@ tags:
 > [!abstract] Conclusión en una línea
 > Lo que más se repite en las ofertas de práctica de ciberseguridad y riesgo TI en Chile es **Power BI + Excel**, el **ecosistema Microsoft** y la lógica de **riesgos y controles (ISO/NIST)**. Lo tercero ya lo tengo; lo primero es la brecha más rentable de cerrar.
 
-Investigación del 28-nov-2026 sobre ofertas reales (FirstJob y avisos directos). Ver cómo se cierra cada brecha en [[Plan de Desarrollo Profesional]].
+Investigación del 28-nov-2026 sobre ofertas reales (FirstJob y avisos directos). Ver cómo se cierra cada brecha en [[Plan de Desarrollo Profesional]]. Panorama general del mercado (sueldos, sectores, especializaciones): [[Carrera y Mercado Laboral TI 2026-2028]].
 
 ## Qué pide el mercado (tecnologías transversales)
 | Tecnología | Dónde aparece | Mi situación |

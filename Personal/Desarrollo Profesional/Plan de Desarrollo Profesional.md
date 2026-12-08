@@ -12,7 +12,7 @@ tags:
 > [!abstract] Meta
 > Especializarme en **ciberseguridad**, entrando al mundo laboral por **cloud**, y probar ciencia de datos, IA e IoT **dentro de los mismos proyectos**, sin abrir carreras paralelas.
 
-Versión completa: [Google Doc del plan](https://docs.google.com/document/d/1RwXkOSLNB9jE9H6sjY7opuUFeTIYX0wOKSr9GcPlylc/edit) · Contexto del mercado: [[Mercado Laboral y Prácticas 2027]]
+Versión completa: [Google Doc del plan](https://docs.google.com/document/d/1RwXkOSLNB9jE9H6sjY7opuUFeTIYX0wOKSr9GcPlylc/edit) · Contexto del mercado: [[Carrera y Mercado Laboral TI 2026-2028]] y [[Mercado Laboral y Prácticas 2027]]
 
 ## Dirección
 - **Puerta de entrada: Cloud Security / DevSecOps.** Junta lo que ya sé (desarrollo, Docker, CI/CD) con seguridad y nube. Desde ahí puedo moverme a SOC, seguridad cloud o riesgo tecnológico, y el CV no queda enfocado solo en ciberseguridad.

@@ -8,6 +8,8 @@ tags:
 
 # Lista de lectura: Ingeniería Civil Informática
 
+Versión en Google Docs: [Lista de lectura – Ingeniería Civil Informática](https://docs.google.com/document/d/1c0uMZf_I9SYLPc-nkDvom0M1yAZecJ7l_lhHM0Zy4do)
+
 Lista armada para explorar especialidades antes de elegir una (ciberseguridad, datos, IA, IoT e Industria 4.0). Los libros marcados con [En tu Drive] ya están en tu carpeta BOOKS (o en ComputersNetworksBooks) y el título enlaza al archivo. No hace falta leerlos completos ni en orden estricto: los de referencia se consultan por capítulos.
 
 ## 1. Lectura esencial transversal
