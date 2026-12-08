@@ -1,6 +1,12 @@
-[lista-de-lectura.md](https://github.com/user-attachments/files/35540548/lista-de-lectura.md)[Uploading lista-de# 
+---
+tipo: lista-de-lectura
+actualizado: 2026-11-28
+tags:
+  - libros
+  - desarrollo-profesional
+---
 
-Lista de lectura: Ingeniería Civil Informática
+# Lista de lectura: Ingeniería Civil Informática
 
 Lista armada para explorar especialidades antes de elegir una (ciberseguridad, datos, IA, IoT e Industria 4.0). Los libros marcados con [En tu Drive] ya están en tu carpeta BOOKS (o en ComputersNetworksBooks) y el título enlaza al archivo. No hace falta leerlos completos ni en orden estricto: los de referencia se consultan por capítulos.
 
@@ -17,7 +23,7 @@ Lo que todo Ingeniero Civil Informático debería dominar, sin importar la espec
 7. **Database System Concepts** — Silberschatz, Korth y Sudarshan. Modelo relacional, SQL, transacciones e índices. Las bases de datos están en todos los trabajos.
 8. [**Introduction to the Theory of Computation**](https://drive.google.com/file/d/1DCkZZseqDKOzKWXyJHTZBZkNAvZQqdmc/view) — Michael Sipser *[En tu Drive]*. Autómatas, computabilidad y complejidad. Te enseña qué se puede (y qué no) resolver con un computador.
 9. **The Pragmatic Programmer** — David Thomas y Andrew Hunt. Hábitos de un buen profesional de software: automatizar, no repetirse, hacerse cargo del código.
-10. **Version Control with Git** — Jon Loeliger y Matthew McCullough. Cómo funciona Git por dentro: ramas complejas, conflictos, historial. Es tu herramienta de todos los días, en cualquier especialidad. Ya lo tenías en tu lista de Obsidian.
+10. **Version Control with Git** — Jon Loeliger y Matthew McCullough. Cómo funciona Git por dentro: ramas complejas, conflictos, historial. Es tu herramienta de todos los días, en cualquier especialidad. Ficha: [[Version Control with Git]].
 11. **A Philosophy of Software Design** — John Ousterhout. Corto y muy práctico: cómo diseñar módulos simples y reducir la complejidad.
 12. **The Mythical Man-Month** — Frederick Brooks. Clásico de gestión de proyectos de software. Explica por qué sumar gente a un proyecto atrasado lo atrasa más.
 13. [**Designing Data-Intensive Applications**](https://drive.google.com/file/d/1cQdrNN3tAjHiBSdRFqm7lX8r0tCA3-dJ/view) — Martin Kleppmann *[En tu Drive]*. Cómo funcionan los sistemas modernos que almacenan y mueven datos: replicación, particionado, consistencia. Puente entre lo teórico y la industria.
@@ -38,13 +44,13 @@ De las redes y el bajo nivel hasta la defensa, el ataque y el riesgo.
 2. [**Computer Networks: A Systems Approach**](https://drive.google.com/file/d/1CIJIwgpfcf55c_Ej7jdI2aY6sncMQmhG/view) — Larry Peterson y Bruce Davie *[En tu Drive]*. Profundiza en redes y telecomunicaciones desde la perspectiva de diseño de sistemas. Versión abierta en systemsapproach.org.
 3. **TCP/IP Illustrated, Vol. 1** — W. Richard Stevens. Los protocolos a nivel de paquete. Es lo que vas a ver en Wireshark y en un SOC.
 4. **How Linux Works** — Brian Ward. Cómo funciona Linux por dentro: arranque, procesos, red, permisos. La mayoría de las herramientas de seguridad viven en Linux.
-5. **Linux Pocket Guide** — Daniel J. Barrett. Referencia rápida de comandos para tener a mano en la terminal. Complementa a Ward: él explica cómo funciona, este te dice cómo usarlo. Ya lo tenías en tu lista de Obsidian.
-6. **Network Security Assessment** — Chris McNab. Auditoría de redes como la hace un profesional: descubrimiento, enumeración y evaluación de vulnerabilidades. Es la versión profesional de lo que hiciste en CYSE con Nmap y WhatWeb. Ya lo tenías en tu lista de Obsidian.
+5. **Linux Pocket Guide** — Daniel J. Barrett. Referencia rápida de comandos para tener a mano en la terminal. Complementa a Ward: él explica cómo funciona, este te dice cómo usarlo. Ficha: [[Linux Pocket Guide]].
+6. **Network Security Assessment** — Chris McNab. Auditoría de redes como la hace un profesional: descubrimiento, enumeración y evaluación de vulnerabilidades. Es la versión profesional de lo que hiciste en CYSE con Nmap y WhatWeb. Ficha: [[Network Security Assessment]].
 7. **Hacking: The Art of Exploitation** — Jon Erickson. C, memoria y ensamblador aplicados a la explotación. Practica antes C con los ejercicios de tu carpeta.
 8. **Serious Cryptography** — Jean-Philippe Aumasson. Criptografía moderna explicada para ingenieros, sin perder rigor. Si quieres la matemática a fondo: Understanding Cryptography (Paar y Pelzl).
 9. **Security Engineering** — Ross Anderson. La visión completa de la seguridad: personas, protocolos, economía y sistemas. Disponible gratis en la web del autor.
 10. **The Practice of Network Security Monitoring** — Richard Bejtlich. Defensa (blue team): detectar y responder incidentes. Lo que hacen los practicantes en bancos y SOC.
-11. **Zero Trust Networks** — Evan Gilman y Doug Barth. Arquitectura de seguridad moderna: no confiar por defecto en nada, ni dentro ni fuera de la red. Muy pedido en banca. Ya lo tenías en tu lista de Obsidian.
+11. **Zero Trust Networks** — Evan Gilman y Doug Barth. Arquitectura de seguridad moderna: no confiar por defecto en nada, ni dentro ni fuera de la red. Muy pedido en banca. Ficha: [[Zero Trust Networks]].
 12. **Real-World Bug Hunting** — Peter Yaworski. Ataque web con casos reales de bug bounty. Complementa con los estándares OWASP de tu carpeta (MASVS y Top 10 para aplicaciones agénticas).
 13. **How to Measure Anything in Cybersecurity Risk** — Douglas Hubbard y Richard Seiersen. Riesgo tecnológico cuantitativo: el enfoque que buscan banca y retail en gestión de riesgo.
 
@@ -62,7 +68,7 @@ De la estadística y el álgebra hasta la ingeniería de datos en producción.
 2. **Practical Linear Algebra for Data Science** — Mike X Cohen. Álgebra lineal con Python, enfocada en lo que se usa en datos y ML.
 3. **SQL for Data Analysis** — Cathy Tanimura. SQL aplicado a análisis real: series de tiempo, cohortes, limpieza de datos.
 4. [**Python for Data Analysis**](https://drive.google.com/file/d/1mKv8JFGq9BybeqpIftpDd2swGUWzUbcz/view) — Wes McKinney *[En tu Drive]*. pandas, NumPy y Jupyter, escrito por el creador de pandas. La 3ª edición está abierta en la web del autor.
-5. **Fluent Python** — Luciano Ramalho. Pasar de usar Python a dominarlo: modelo de datos, iteradores, concurrencia, tipado. Sirve igual para datos, IA y ciberseguridad. Ya lo tenías en tu lista de Obsidian.
+5. **Fluent Python** — Luciano Ramalho. Pasar de usar Python a dominarlo: modelo de datos, iteradores, concurrencia, tipado. Sirve igual para datos, IA y ciberseguridad. Ficha: [[Fluent Python]].
 6. **Practical Statistics for Data Scientists** — Peter Bruce, Andrew Bruce y Peter Gedeck. La estadística que realmente se usa en análisis, con ejemplos en Python y R.
 7. **Storytelling with Data** — Cole Nussbaumer Knaflic. Cómo comunicar con gráficos. El análisis vale poco si no se entiende.
 8. **The Data Warehouse Toolkit** — Ralph Kimball y Margy Ross. Modelado dimensional: cómo se organizan los datos para analítica en empresas.
@@ -78,7 +84,7 @@ De la matemática del aprendizaje hasta modelos en producción y LLMs.
 3. [**The Discipline of Machine Learning (paper)**](https://drive.google.com/file/d/1rOp9oEWzDGurRWMZTOb-oz-lsY6G5lE_/view) — Tom M. Mitchell *[En tu Drive]*. Qué es ML como disciplina y qué preguntas busca responder. Muy breve.
 4. [**Inteligencia Artificial: Un Enfoque Moderno**](https://drive.google.com/file/d/1ZjPtoYCsKxpAt5qLZuNqhGks5kKcLtGo/view) — Stuart Russell y Peter Norvig *[En tu Drive]*. El panorama completo de la IA: búsqueda, lógica, probabilidad, aprendizaje. Úsalo como referencia.
 5. **An Introduction to Statistical Learning (edición Python)** — James, Witten, Hastie, Tibshirani y Taylor. La mejor entrada a ML clásico con base estadística. Gratis en statlearning.com.
-6. **Hands-On Machine Learning** — Aurélien Géron. ML práctico de punta a punta con scikit-learn y deep learning. Busca la edición más reciente. Ya lo tenías en tu lista de Obsidian.
+6. **Hands-On Machine Learning** — Aurélien Géron. ML práctico de punta a punta con scikit-learn y deep learning. Busca la edición más reciente. Ficha: [[Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow]].
 7. **Dive into Deep Learning** — Zhang, Lipton, Li y Smola. Deep learning interactivo, con código ejecutable. Gratis en d2l.ai. Como alternativa más teórica: Deep Learning (Goodfellow, Bengio y Courville).
 8. **Designing Machine Learning Systems** — Chip Huyen. Llevar modelos a producción: datos, despliegue, monitoreo (MLOps).
 9. **AI Engineering** — Chip Huyen. Construir aplicaciones sobre modelos de lenguaje (LLMs): evaluación, RAG, agentes.
@@ -136,7 +142,7 @@ No son libros técnicos de la carrera, pero te ayudan a crecer como profesional 
 - **The Cuckoo's Egg** — Cliff Stoll. La historia real de la caza de un hacker en los 80.
 - **Sandworm** — Andy Greenberg. Ciberataques estatales contra infraestructura crítica.
 - [**Ciberguerra (PDF en tu carpeta)**](https://drive.google.com/file/d/10_2tZCET93dJffdLvJg49fZw2vAcAxtY/view) *[En tu Drive]*. Impactos y desafíos de la guerra en el ciberespacio.
-- [**1984**](https://drive.google.com/file/d/1Hu1cTLq33JXHNsGpKuuXyxJ9D5D25nwJ/view) — George Orwell *[En tu Drive]*. La novela clásica sobre vigilancia. Lectura de contexto si te interesa la privacidad.
+- [**1984**](https://drive.google.com/file/d/1Hu1cTLq33JXHNsGpKuuXyxJ9D5D25nwJ/view) — George Orwell *[En tu Drive]*. La novela clásica sobre vigilancia. Lectura de contexto si te interesa la privacidad. Ficha: [[1984]].
 
 ## Si empiezas hoy
 
@@ -147,4 +153,5 @@ No son libros técnicos de la carrera, pero te ayudan a crecer como profesional 
 5. Deep Work o Atomic Habits: para sostener el ritmo de lectura.
 
 *Actualizado: 28 de noviembre de 2026 (se sumaron los libros de tu lista de Obsidian).*
--lectura.md…]()
+
+← [[Inicio]] · [[Cursos y Autoaprendizaje]]
