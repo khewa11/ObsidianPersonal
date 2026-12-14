@@ -10,6 +10,10 @@ tags:
 > **TickTick** = lo que hay que hacer (acciones con fecha).
 > **Obsidian** = lo que sé y decido (apuntes, planes, bitácoras).
 
+## 🗓️ Plan 2027
+> [!important] [[Plan 2027]]
+> Mi hoja de ruta del año: los tres frentes, las etapas, las lecturas mes a mes, el emprendimiento web, la rutina semanal y los indicadores a diciembre.
+
 ## 🎯 Foco hasta enero 2027
 - [[P1 - Homelab SOC con Wazuh]] (en curso)
 - [[P2 - Matriz de Riesgos ISO 27001 y NIST CSF]]
@@ -29,6 +33,7 @@ tags:
 
 ## 📚 Lectura
 - [[lista-de-lectura-ici|Lista de lectura ICI]]
+- [[Plan 2027#Lecturas 2027|Lecturas 2027 mes a mes]]
 - Fichas de libros: carpeta `Personal/Books`
 
 ## 🛠️ Proyectos personales
