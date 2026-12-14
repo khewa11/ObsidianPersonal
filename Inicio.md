@@ -39,6 +39,9 @@ tags:
 ## 🛠️ Proyectos personales
 - [[Bot Cervecería Ayewün]]
 
+## 💪 Fitness
+- [[Plan Fitness]]: postura, rutina en casa y progresión
+
 ## 🔁 Revisión semanal (domingo, 20 min)
 1. Vaciar la bandeja de TickTick y ponerle fecha a lo pendiente.
 2. Actualizar estado y bitácora de cada proyecto activo.
