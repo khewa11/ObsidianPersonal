@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1182" viewBox="0 0 720 1182" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img"><title>Ruta de aprendizaje para mi práctica</title><rect width="720" height="1182" rx="12" fill="#fff"/><text x="40" y="62" font-size="32" fill="#1f1f1f" font-weight="700" text-anchor="start">Ruta de aprendizaje para mi práctica</text>
+<text x="40" y="96" font-size="19" fill="#5e5e5e" font-weight="400" text-anchor="start">Datos, IA y transformación digital · verano 2027</text>
+<rect x="40" y="130" width="640" height="48" rx="8" fill="#185FA5"/>
+<text x="60" y="161" font-size="21" fill="#fff" font-weight="700" text-anchor="start">Antes de la práctica</text>
+<text x="660" y="161" font-size="18" fill="#fff" font-weight="400" text-anchor="end">23 dic – 3 ene</text>
+<path d="M64 244V364" stroke="#185FA5" stroke-width="3"/>
+<circle cx="64" cy="224" r="22" fill="#185FA5"/>
+<text x="64" y="231" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<rect x="104" y="196" width="576" height="134" rx="10" fill="#E6F1FB"/>
+<text x="124" y="225" font-size="16" fill="#0C447C" font-weight="400" text-anchor="start">23 – 26 dic</text>
+<text x="124" y="254" font-size="22" fill="#0C447C" font-weight="700" text-anchor="start">Mantenimiento y SAP PM</text>
+<text x="124" y="282" font-size="17" fill="#2c2c2c" font-weight="400" text-anchor="start">Aviso, orden de trabajo, equipo, MTBF, MTTR y backlog</text>
+<text x="124" y="311" font-size="17" fill="#0C447C" font-weight="700" text-anchor="start">Logro: entiendo el idioma de la planta</text>
+<path d="M64 394V514" stroke="#185FA5" stroke-width="3"/>
+<circle cx="64" cy="374" r="22" fill="#185FA5"/>
+<text x="64" y="381" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<rect x="104" y="346" width="576" height="134" rx="10" fill="#E6F1FB"/>
+<text x="124" y="375" font-size="16" fill="#0C447C" font-weight="400" text-anchor="start">27 – 29 dic</text>
+<text x="124" y="404" font-size="22" fill="#0C447C" font-weight="700" text-anchor="start">Power BI y SQL</text>
+<text x="124" y="432" font-size="17" fill="#2c2c2c" font-weight="400" text-anchor="start">Power Query, modelo estrella, DAX básico, joins y CTE</text>
+<text x="124" y="461" font-size="17" fill="#0C447C" font-weight="700" text-anchor="start">Logro: conecto y modelo datos</text>
+<circle cx="64" cy="524" r="22" fill="#185FA5"/>
+<text x="64" y="531" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<rect x="104" y="496" width="576" height="134" rx="10" fill="#E6F1FB"/>
+<text x="124" y="525" font-size="16" fill="#0C447C" font-weight="400" text-anchor="start">30 dic, 2 y 3 ene</text>
+<text x="124" y="554" font-size="22" fill="#0C447C" font-weight="700" text-anchor="start">Miniproyecto</text>
+<text x="124" y="582" font-size="17" fill="#2c2c2c" font-weight="400" text-anchor="start">Dashboard de mantención con datos inventados</text>
+<text x="124" y="611" font-size="17" fill="#0C447C" font-weight="700" text-anchor="start">Logro: llego con algo que mostrar</text>
+<rect x="40" y="646" width="640" height="48" rx="8" fill="#0F6E56"/>
+<text x="60" y="677" font-size="21" fill="#fff" font-weight="700" text-anchor="start">Durante la práctica</text>
+<text x="660" y="677" font-size="18" fill="#fff" font-weight="400" text-anchor="end">4 ene – 26 feb</text>
+<path d="M64 760V880" stroke="#0F6E56" stroke-width="3"/>
+<circle cx="64" cy="740" r="22" fill="#0F6E56"/>
+<text x="64" y="747" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<rect x="104" y="712" width="576" height="134" rx="10" fill="#E1F5EE"/>
+<text x="124" y="741" font-size="16" fill="#085041" font-weight="400" text-anchor="start">Semanas 1 y 2 · 4 – 15 ene</text>
+<text x="124" y="770" font-size="22" fill="#085041" font-weight="700" text-anchor="start">Levantamiento</text>
+<text x="124" y="798" font-size="17" fill="#2c2c2c" font-weight="400" text-anchor="start">Entrevistas, visitas a planta y mapa de fuentes de datos</text>
+<text x="124" y="827" font-size="17" fill="#085041" font-weight="700" text-anchor="start">Entrega: requisitos validados</text>
+<path d="M64 910V1030" stroke="#0F6E56" stroke-width="3"/>
+<circle cx="64" cy="890" r="22" fill="#0F6E56"/>
+<text x="64" y="897" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<rect x="104" y="862" width="576" height="134" rx="10" fill="#E1F5EE"/>
+<text x="124" y="891" font-size="16" fill="#085041" font-weight="400" text-anchor="start">Semanas 3 a 6 · 18 ene – 12 feb</text>
+<text x="124" y="920" font-size="22" fill="#085041" font-weight="700" text-anchor="start">Construcción</text>
+<text x="124" y="948" font-size="17" fill="#2c2c2c" font-weight="400" text-anchor="start">Prototipo temprano, comentarios de usuarios y mejoras</text>
+<text x="124" y="977" font-size="17" fill="#085041" font-weight="700" text-anchor="start">Entrega: dashboard funcionando</text>
+<circle cx="64" cy="1040" r="22" fill="#0F6E56"/>
+<text x="64" y="1047" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<rect x="104" y="1012" width="576" height="134" rx="10" fill="#E1F5EE"/>
+<text x="124" y="1041" font-size="16" fill="#085041" font-weight="400" text-anchor="start">Semanas 7 y 8 · 15 – 26 feb</text>
+<text x="124" y="1070" font-size="22" fill="#085041" font-weight="700" text-anchor="start">Cierre</text>
+<text x="124" y="1098" font-size="17" fill="#2c2c2c" font-weight="400" text-anchor="start">Documentar, capacitar y medir el antes y el después</text>
+<text x="124" y="1127" font-size="17" fill="#085041" font-weight="700" text-anchor="start">Entrega: resultados para el CV</text></svg>
