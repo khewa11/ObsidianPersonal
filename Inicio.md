@@ -15,6 +15,7 @@ tags:
 > Mi hoja de ruta del año: los tres frentes, las etapas, las lecturas mes a mes, el emprendimiento web, la rutina semanal y los indicadores a diciembre.
 
 ## 🎯 Foco hasta enero 2027
+- [[Ruta de Aprendizaje Práctica 2027]]: preparación para la práctica (parte el 4 de enero)
 - [[P1 - Homelab SOC con Wazuh]] (en curso)
 - [[P2 - Matriz de Riesgos ISO 27001 y NIST CSF]]
 - Terminar el Google Cybersecurity Certificate → [[Certificaciones]]
