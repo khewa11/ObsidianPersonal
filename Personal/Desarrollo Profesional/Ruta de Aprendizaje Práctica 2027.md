@@ -13,7 +13,7 @@ tags:
 > [!abstract] Idea central
 > "PM" es gestión de proyectos (PMO), no mantenimiento. Primero entender cómo se mide un proyecto, después analizarlo con datos y al final automatizar el reporte.
 
-Relacionado: [[Plan 2027]] · [[Mercado Laboral y Prácticas 2027]] · [[Cursos y Autoaprendizaje]]
+Relacionado: [[CMPC - Negocio y Proceso]] · [[Plan 2027]] · [[Mercado Laboral y Prácticas 2027]] · [[Cursos y Autoaprendizaje]]
 
 ## La práctica en una mirada
 Dos meses, desde el 4 de enero. Cuatro líneas, más apoyo en mesas de trabajo y solicitudes semanales:
